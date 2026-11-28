@@ -7,6 +7,14 @@ VRChat の外部連携仕様（OSC・REST API・WebSocket）をまとめた、AI
 Claude Code のスキル機能と連携し、VRChat 連携ツール・ボット・自動化スクリプトの開発を支援します。
 `SKILL.md` がエントリーポイントとなり、AIエージェントが適切なファイルを参照して回答します。
 
+## インストール
+
+スキル名（`SKILL.md` の `name`）とディレクトリ名を一致させるため、`vrchat-agent-skills` という名前で配置してください。
+
+```bash
+git clone https://github.com/rei-shirataki/VRChat-agent-skills.git ~/.claude/skills/vrchat-agent-skills
+```
+
 ## ディレクトリ構成
 
 ```
